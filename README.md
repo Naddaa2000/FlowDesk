@@ -21,6 +21,7 @@ npm run dev
 ```
 
 Open http://localhost:5173
+live link: https://flow-desk-eight-theta.vercel.app/
 
 ### Seed logins
 - `admin@flowdesk.app` / `password123` — create projects, assign leads, add members
